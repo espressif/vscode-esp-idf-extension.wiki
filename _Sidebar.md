@@ -1,3 +1,5 @@
 - [Home](Home)
 - [Developer Maintainer Docs](Developer-Maintainer-Docs)
   - [Release Process](Release-Process)
+  - [Rainmaker](Rainmaker)
+  - [Heap Tracing](Heap-Tracing)
