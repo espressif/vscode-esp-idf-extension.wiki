@@ -50,9 +50,10 @@ This roadmap outlines the **strategic direction, guiding principles, and planned
 
 
 ### VS Code UX & Tooling Enhancements
-* [ ] Webview for editing multiple project configurations.
+* [ ] Webview for editing [multiple project configurations](https://github.com/espressif/vscode-esp-idf-extension/pull/1679).
 * [ ] Enable Hints Viewer support for **monitor output**.
-* [ ] Power Optimization Viewer – https://jira.espressif.com:8443/browse/OCD-1310
+* [ ] [Power Optimization Viewer ](https://jira.espressif.com:8443/browse/OCD-1310)
+* [ ] [SBOM integration for ESP-IDF](https://gitlab.espressif.cn:6688/espressif/esp-idf-sbom/-/merge_requests/96)
 
 ---
 
