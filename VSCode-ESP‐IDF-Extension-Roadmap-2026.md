@@ -67,7 +67,7 @@ This roadmap outlines the **strategic direction, guiding principles, and planned
 * [ ] GPIO Checker.
 * [ ] AI-powered code generation.
 * [ ] Hints Viewer integration with AI explanations.
-* [ ] Pre-built prompts for common ESP-IDF workflows.
+* [ ] Pre-built prompts for common ESP-IDF workflows  - Check [Agent Skills](https://code.visualstudio.com/docs/copilot/customization/agent-skills)
 
 ### AI-Powered Debugging Assistant
 * [ ] Given a build error, stack trace, or crash log, AI suggests likely causes and solutions.
