@@ -45,6 +45,10 @@ This roadmap outlines the **strategic direction, guiding principles, and planned
 ### Release Cadence
 * [ ] Ensure at least **one quarterly release** with documented improvements and fixes.
 
+### Separate extension dedicated to ESP-IDF development
+* [ ] Developing a separate extension dedicated to ESP-IDF developers would help them use it alongside the existing ESP-IDF VS Code functionality. During ESP-IDF development, developers may create multiple development profiles and frequently switch between different projects. We need to think about how to address these use cases effectively.
+
+
 ### VS Code UX & Tooling Enhancements
 * [ ] Webview for editing multiple project configurations.
 * [ ] Enable Hints Viewer support for **monitor output**.
