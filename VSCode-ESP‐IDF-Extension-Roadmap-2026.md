@@ -91,3 +91,4 @@ This roadmap outlines the **strategic direction, guiding principles, and planned
 * [ ] Keep documentation up to date, especially for EIM integration.
 * [ ] Maintain Chinese translations.
 * [ ] Create tutorials for each major VS Code extension functionality.
+* [ ] Document about availablity of espressif MCP servers https://mcp.espressif.com/
