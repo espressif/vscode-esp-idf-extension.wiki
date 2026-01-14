@@ -21,7 +21,9 @@ This wiki describes how we release a new version to the public.
 
 VS Code marketplace does not support RC or other releases that don't follow major.minor.patch format. The alternative we found is to effectively define a version as `pre-release` and use that.
 
-`git tag -a v1.10.5-rc.1 -m “Release candidate 1 for version 1.10.5”`
-`git push origin v1.10.5-rc.1`
+```
+git tag -a v1.10.5-rc.1 -m “Release candidate 1 for version 1.10.5”
+git push origin v1.10.5-rc.1
+```
 
 NOTE: For pre-release, don’t need to do yarn —version —patch but consider that CI will extract version from tag so can’t do `v1.10.5-rc.1` and `v1.10.5-rc.2` which are effectively the same version.
