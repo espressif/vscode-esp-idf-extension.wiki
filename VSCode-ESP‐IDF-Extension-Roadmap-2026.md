@@ -37,6 +37,7 @@ This roadmap outlines the **strategic direction, guiding principles, and planned
 ### OpenOCD & Debugging Improvements
 * [ ] Improve OpenOCD detection scripts and capability handling.
 * [ ] Address unstable debugging issues across platforms.
+* [ ] Dynmaic hardware watchpoints limit - instead of hard coding in the IDE's, we can get it from the tools/openocd.
 
 #### Multiple Identical Boards Detection
 * [ ] Improve board identification when multiple identical targets are connected (e.g. 2× ESP32-C5).
