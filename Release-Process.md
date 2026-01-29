@@ -13,7 +13,8 @@ This wiki describes how we release a new version to the public.
    |__Major__|`yarn version --major`|
 
 - You can now push the commit using this command `$ git push origin master`
-- You have to push the tag too, so that the CI can kicks in and deploy the extension to the Marketplace and also release under github releases tab
+- You have to push the tag too, so that the CI can kicks in and deploy the extension to the Marketplace and also release under github releases tab.
+- A Release draft will be created and the maintainer should add changelog information and publish the draft for the new release to be visible in https://github.com/espressif/vscode-esp-idf-extension/releases
 
 Example patch release. This will increase patch in v<major>.<minor>.<patch>, push it to GitHub and push the new version tag in GitHub (vx.x.x). On the repository, when a tag of form vx.x.x is added a Release workflow is triggered which will publish the extension to marketplace for VS Code and OpenVSX.
 
